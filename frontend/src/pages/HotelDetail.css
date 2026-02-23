@@ -1,0 +1,86 @@
+.hotel-detail-container {
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.hotel-detail-container h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.hotel-city {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.hotel-description {
+  font-size: 16px;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 50px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.facilities-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 24px;
+  max-width: 400px;
+  text-align: left;
+}
+
+.facilities-list li {
+  margin: 8px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.facilities-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #2563eb;
+}
+
+.book-now-btn {
+  display: inline-block;
+  padding: 14px 26px;
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.book-now-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(37,99,235,0.4);
+}
+
+@media (max-width: 480px) {
+  .hotel-detail-container {
+    padding: 16px;
+  }
+
+  .hotel-description {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,75 @@
+.hotel-list {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 60px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hotel-list h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.hotel-list h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%);
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.hotel-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .hotel-list {
+    padding: 40px 15px;
+  }
+
+  .hotel-list h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .hotel-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hotel-list {
+    padding: 30px 10px;
+  }
+
+  .hotel-list h1 {
+    font-size: 28px;
+  }
+
+  .hotel-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 25px;
+  }
+}
